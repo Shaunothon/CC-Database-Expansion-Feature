@@ -1,8 +1,8 @@
-# Credit Card Rewards Finder Feature
+# Credit Card Rewards Database Expansion Feature
 
 Created by: Shaun Sheffey
 
-** Credit Card Rewards Database Expansion **
+** Credit Card Rewards Database Expansion Feature **
 
 ## Introduction
 
